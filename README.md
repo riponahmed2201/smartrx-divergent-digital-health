@@ -5,8 +5,9 @@ Welcome to the **SmartRX** project repository.
 ---
 
 ## 📚 Documentation
-1. 📘 **[SMARTRX_MASTER_SPECIFICATION.md](file:///home/ripon/Development/Divergent/Project/smartrx/SMARTRX_MASTER_SPECIFICATION.md)** — সম্পূর্ণ টেকনিক্যাল স্পেসিফিকেশন, ৯২টি স্ক্রিনের বিশদ বিবরণ, ডাটাবেজ স্কিমা ও আর্কিটেকচার।
-2. 📱 **[SMARTRX_PROJECT_OVERVIEW.md](file:///home/ripon/Development/Divergent/Project/smartrx/SMARTRX_PROJECT_OVERVIEW.md)** — এক নজরে প্রজেক্ট ওভারভিউ ও এক্সিকিউটিভ সামারি।
+1. ⚡ **[SMARTRX_PITCH_SUMMARY.md](file:///home/ripon/Development/Divergent/Project/smartrx/SMARTRX_PITCH_SUMMARY.md)** — **(To-The-Point Cheat Sheet)** যে কাউকে ৩০ সেকেন্ড থেকে ১ মিনিটে প্রজেক্টটি বোঝানোর জন্য শর্ট প্রেজেন্টেশন গাইড।
+2. 📘 **[SMARTRX_MASTER_SPECIFICATION.md](file:///home/ripon/Development/Divergent/Project/smartrx/SMARTRX_MASTER_SPECIFICATION.md)** — সম্পূর্ণ টেকনিক্যাল স্পেসিফিকেশন, ৯২টি স্ক্রিনের বিশদ বিবরণ, ডাটাবেজ স্কিমা ও আর্কিটেকচার।
+3. 📱 **[SMARTRX_PROJECT_OVERVIEW.md](file:///home/ripon/Development/Divergent/Project/smartrx/SMARTRX_PROJECT_OVERVIEW.md)** — এক্সিকিউটিভ সামারি।
 
 ---
 
@@ -23,18 +24,3 @@ xdg-open "SmartRX App (shareable) v04.html"
 python3 -m http.server 8080
 # then visit: http://localhost:8080/SmartRX%20App%20(shareable)%20v04.html
 ```
-
----
-
-## 🎯 Quick Project Summary
-- **Organization / Client:** Divergent
-- **App Version:** 2.1.0 (Build 214)
-- **Target Audience:** Patients & Families across Bangladesh
-- **Core Value Proposition:**
-  1. **Prescription Archiving & OCR Breakdown** into 8 structured sections.
-  2. **Drug Price Engine** (Find cheaper generic alternatives; compare Square, Beximco, Incepta, etc.).
-  3. **Diagnostic Test Price Comparison** across certified test centres (Popular, Ibn Sina, Labaid, etc.).
-  4. **Multi-Patient Family Records & Vitals Tracking** (Blood pressure, sugar, pulse, BMI).
-  5. **Health Literacy & Medical Degrees Decoder** (MBBS, FCPS, MD, etc.).
-  6. **Rewards System** (Earn points for uploading prescriptions; cash out via bKash, Nagad, Rocket or mobile recharge).
-
