@@ -3,6 +3,7 @@
 Thumbs.db
 
 # Editor & IDE
+.vscode/
 .idea/
 *.swp
 *.swo
@@ -11,5 +12,3 @@ Thumbs.db
 *.log
 scratch/
 tmp/
-config.bat
-node_modules
